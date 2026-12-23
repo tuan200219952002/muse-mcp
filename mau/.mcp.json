@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "muse": { "type": "http", "url": "http://127.0.0.1:18700/mcp" }
+  }
+}
